@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Samuel Melara - RU 5268919</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Trabalho de Desenvolvimento WEB</h1>
+        <p class="subtitle">Samuel Melara</p>
+    </header>
+
+    <nav class="icon-menu">
+        <div class="nav-item" onclick="showSection('sobre')">Sobre Mim</div>
+        <div class="nav-item" onclick="showSection('formacao')">Formação</div>
+        <div class="nav-item" onclick="showSection('portfolio')">Portfólio</div>
+        <div class="nav-item" onclick="showSection('contato')">Contato</div>
+    </nav>
+
+    <main id="content">
+        <section id="sobre" class="content-section active">
+            <h2>Sobre Mim</h2>
+            <p><strong>Nome:</strong> Samuel Melara</p>
+            <p><strong>Data de Nascimento:</strong> 23/01/1988</p>
+            <p><strong>Hobby:</strong> esportes, gastronomia e programação</p>
+        </section>
+
+        <section id="formacao" class="content-section">
+            <h2>Formação</h2>
+            <p>Formado em <strong>Automação Industrial</strong> no <strong>SENAI - Mecatônica</strong>.</p>
+            <p>Atualmente cursando <strong>Ciências da Computação</strong> na <strong>UNINTER</strong>.</p>
+        </section>
+
+        <section id="portfolio" class="content-section">
+            <h2>Portfólio</h2>
+            <p>Estudante de <strong>Ciências da Computação</strong> e profissional atuante como <strong>Técnico Eletrônico</strong>.</p>
+        </section>
+
+        <section id="contato" class="content-section">
+            <h2>Contato</h2>
+            <p>Entre em contato diretamente pelo meu WhatsApp:</p>
+            <a href="https://w.app/6exq3o" target="_blank" class="btn-whatsapp">Chamar no WhatsApp</a>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
